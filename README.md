@@ -1,6 +1,6 @@
 # Prabha Arivalagan
 
-Senior AI Architect & Engineer. Writing field notes on production AI agents, LLM evaluation, RAG systems, and cloud architecture at **[prabha.dev](https://prabha.dev)**.
+Senior AI Architect. Writing field notes on production AI agents, LLM evaluation, RAG systems, and cloud architecture at **[prabha.dev](https://prabha.dev)**.
 
 ## Links
 
